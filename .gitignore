@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+.idea/
+build/
+cmake-build-*/
+**/.pio
+**/.pioenvs
+**/.piolibdeps
+**/.cache
+*.zip
